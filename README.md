@@ -151,6 +151,9 @@ Vehicle-Access-Management-System/
 ├── .gitignore
 ├── README.md
 └── dir
+...
+       
+```
 ## Main Components
 
 - `SWA/` — Main Windows Forms application source code
