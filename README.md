@@ -74,6 +74,7 @@ The application follows a traditional desktop application architecture consistin
                      |
                      v
         Microsoft ReportViewer / RDLC
+```
 
 ## Functional Modules
 
@@ -297,4 +298,6 @@ Users should not use, deploy, or redistribute proprietary, confidential, client-
 
 No open-source license is currently provided for this repository.
 
-All rights not expressly granted remain reserved.
+The source code is published for portfolio and historical software-development reference only.
+
+All rights are reserved unless otherwise stated. No permission is granted to copy, modify, distribute, or use the source code for other purposes without appropriate authorization.
