@@ -1,6 +1,6 @@
 # Vehicle Access Management System
 
-A desktop-based vehicle access and record management system developed using C# Windows Forms and Microsoft .NET Framework.
+A desktop-based vehicle access and record management system developed using C# Windows Forms and .NET Framework.
 
 ## Overview
 
@@ -37,8 +37,8 @@ The system provides functionality for managing vehicle access records, driver/pa
 
 ## Security Note
 
-Database credentials and local configuration files are intentionally excluded from this repository.
+Database credentials, passwords, and local configuration files are intentionally excluded from this repository. Any database connection settings included in the source code are sanitized for portfolio publication.
 
 ## Status
 
-Legacy desktop application preserved as a software development portfolio project.
+Legacy desktop application preserved as a software development portfolio project. The repository is provided for documentation and portfolio purposes and may not represent a currently maintained production system.
