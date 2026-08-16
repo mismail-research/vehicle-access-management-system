@@ -1,0 +1,1231 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSWA" targetNamespace="http://tempuri.org/DataSetSWA.xsd" xmlns:mstns="http://tempuri.org/DataSetSWA.xsd" xmlns="http://tempuri.org/DataSetSWA.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="1" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="SWAConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SWAConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.SWA.Properties.Settings.GlobalReference.Default.SWAConnectionString" Provider="System.Data.SqlClient" />
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="SWAConnectionString1" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SWAConnectionString1 (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.SWA.Properties.Settings.GlobalReference.Default.SWAConnectionString1" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="DataTable1TableAdapter" GeneratorDataComponentClassName="DataTable1TableAdapter" Name="DataTable1" UserDataComponentName="DataTable1TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        EntrySummary.*, ExitSummary.*
+FROM            EntrySummary CROSS JOIN
+                         ExitSummary</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="Hiace" DataSetColumn="Hiace" />
+              <Mapping SourceColumn="Truck" DataSetColumn="Truck" />
+              <Mapping SourceColumn="Car" DataSetColumn="Car" />
+              <Mapping SourceColumn="MotorCycle" DataSetColumn="MotorCycle" />
+              <Mapping SourceColumn="Tractor" DataSetColumn="Tractor" />
+              <Mapping SourceColumn="Bus" DataSetColumn="Bus" />
+              <Mapping SourceColumn="Datsun" DataSetColumn="Datsun" />
+              <Mapping SourceColumn="FWO" DataSetColumn="FWO" />
+              <Mapping SourceColumn="MilitaryVehicle" DataSetColumn="MilitaryVehicle" />
+              <Mapping SourceColumn="Men" DataSetColumn="Men" />
+              <Mapping SourceColumn="Women" DataSetColumn="Women" />
+              <Mapping SourceColumn="Children" DataSetColumn="Children" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+              <Mapping SourceColumn="Id1" DataSetColumn="Id1" />
+              <Mapping SourceColumn="Hiace1" DataSetColumn="Hiace1" />
+              <Mapping SourceColumn="Truck1" DataSetColumn="Truck1" />
+              <Mapping SourceColumn="Car1" DataSetColumn="Car1" />
+              <Mapping SourceColumn="MotorCycle1" DataSetColumn="MotorCycle1" />
+              <Mapping SourceColumn="Tractor1" DataSetColumn="Tractor1" />
+              <Mapping SourceColumn="Bus1" DataSetColumn="Bus1" />
+              <Mapping SourceColumn="Datsun1" DataSetColumn="Datsun1" />
+              <Mapping SourceColumn="FWO1" DataSetColumn="FWO1" />
+              <Mapping SourceColumn="MilitaryVehicle1" DataSetColumn="MilitaryVehicle1" />
+              <Mapping SourceColumn="Men1" DataSetColumn="Men1" />
+              <Mapping SourceColumn="Women1" DataSetColumn="Women1" />
+              <Mapping SourceColumn="Children1" DataSetColumn="Children1" />
+              <Mapping SourceColumn="Date1" DataSetColumn="Date1" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EntrySummaryTableAdapter" GeneratorDataComponentClassName="EntrySummaryTableAdapter" Name="EntrySummary" UserDataComponentName="EntrySummaryTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntrySummary" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [EntrySummary] ([Id], [Hiace], [Truck], [Car], [MotorCycle], [Tractor], [Bus], [Datsun], [FWO], [MilitaryVehicle], [Men], [Women], [Children], [Date]) VALUES (@Id, @Hiace, @Truck, @Car, @MotorCycle, @Tractor, @Bus, @Datsun, @FWO, @MilitaryVehicle, @Men, @Women, @Children, @Date)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Hiace" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Hiace" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Truck" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Truck" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Car" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Car" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@MotorCycle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="MotorCycle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Tractor" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Tractor" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Bus" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Bus" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Datsun" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Datsun" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@FWO" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FWO" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@MilitaryVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="MilitaryVehicle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Men" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Men" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Women" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Women" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Children" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Children" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, Hiace, Truck, Car, MotorCycle, Tractor, Bus, Datsun, FWO, MilitaryVehicle, Men, Women, Children, Date
+FROM            EntrySummary
+WHERE        (Date BETWEEN @Date1 AND @Date2)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Date1" ColumnName="Date" DataSourceName="SWA.dbo.EntrySummary" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="Date2" ColumnName="Date" DataSourceName="SWA.dbo.EntrySummary" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="Hiace" DataSetColumn="Hiace" />
+              <Mapping SourceColumn="Truck" DataSetColumn="Truck" />
+              <Mapping SourceColumn="Car" DataSetColumn="Car" />
+              <Mapping SourceColumn="MotorCycle" DataSetColumn="MotorCycle" />
+              <Mapping SourceColumn="Tractor" DataSetColumn="Tractor" />
+              <Mapping SourceColumn="Bus" DataSetColumn="Bus" />
+              <Mapping SourceColumn="Datsun" DataSetColumn="Datsun" />
+              <Mapping SourceColumn="FWO" DataSetColumn="FWO" />
+              <Mapping SourceColumn="MilitaryVehicle" DataSetColumn="MilitaryVehicle" />
+              <Mapping SourceColumn="Men" DataSetColumn="Men" />
+              <Mapping SourceColumn="Women" DataSetColumn="Women" />
+              <Mapping SourceColumn="Children" DataSetColumn="Children" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="ExitSummaryTableAdapter" GeneratorDataComponentClassName="ExitSummaryTableAdapter" Name="ExitSummary" UserDataComponentName="ExitSummaryTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.ExitSummary" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [ExitSummary] ([Id], [Hiace], [Truck], [Car], [MotorCycle], [Tractor], [Bus], [Datsun], [FWO], [MilitaryVehicle], [Men], [Women], [Children], [Date]) VALUES (@Id, @Hiace, @Truck, @Car, @MotorCycle, @Tractor, @Bus, @Datsun, @FWO, @MilitaryVehicle, @Men, @Women, @Children, @Date)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Hiace" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Hiace" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Truck" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Truck" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Car" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Car" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@MotorCycle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="MotorCycle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Tractor" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Tractor" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Bus" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Bus" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Datsun" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Datsun" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@FWO" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FWO" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@MilitaryVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="MilitaryVehicle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Men" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Men" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Women" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Women" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Children" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Children" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, Hiace, Truck, Car, MotorCycle, Tractor, Bus, Datsun, FWO, MilitaryVehicle, Men, Women, Children, Date
+FROM            ExitSummary
+WHERE        (Date BETWEEN @Date1 AND @Date2)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Date1" ColumnName="Date" DataSourceName="SWA.dbo.ExitSummary" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@Date1" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="Date2" ColumnName="Date" DataSourceName="SWA.dbo.ExitSummary" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@Date2" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="Hiace" DataSetColumn="Hiace" />
+              <Mapping SourceColumn="Truck" DataSetColumn="Truck" />
+              <Mapping SourceColumn="Car" DataSetColumn="Car" />
+              <Mapping SourceColumn="MotorCycle" DataSetColumn="MotorCycle" />
+              <Mapping SourceColumn="Tractor" DataSetColumn="Tractor" />
+              <Mapping SourceColumn="Bus" DataSetColumn="Bus" />
+              <Mapping SourceColumn="Datsun" DataSetColumn="Datsun" />
+              <Mapping SourceColumn="FWO" DataSetColumn="FWO" />
+              <Mapping SourceColumn="MilitaryVehicle" DataSetColumn="MilitaryVehicle" />
+              <Mapping SourceColumn="Men" DataSetColumn="Men" />
+              <Mapping SourceColumn="Women" DataSetColumn="Women" />
+              <Mapping SourceColumn="Children" DataSetColumn="Children" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EntryDpsTableAdapter" GeneratorDataComponentClassName="EntryDpsTableAdapter" Name="EntryDps" UserDataComponentName="EntryDpsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [EntryDps] ([Name], [Father], [CNIC], [WattanCard], [Village], [Tribe], [TimeIn], [TimeOut], [Date], [PicPath]) VALUES (@Name, @Father, @CNIC, @WattanCard, @Village, @Tribe, @TimeIn, @TimeOut, @Date, @PicPath)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Name" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Name" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@WattanCard" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="WattanCard" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Village" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Village" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Tribe" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Tribe" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TimeIn" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TimeIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@TimeOut" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="TimeOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@PicPath" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="PicPath" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Name, Father, CNIC, WattanCard, Village, Tribe, TimeIn, TimeOut, Date, PicPath
+FROM            EntryDps
+WHERE        (TimeOut BETWEEN @Time1 AND @Time2)
+ORDER BY TimeOut DESC</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Time1" ColumnName="TimeOut" DataSourceName="SWA.dbo.EntryDps" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Time1" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="TimeOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="Time2" ColumnName="TimeOut" DataSourceName="SWA.dbo.EntryDps" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Time2" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="TimeOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Name" DataSetColumn="Name" />
+              <Mapping SourceColumn="Father" DataSetColumn="Father" />
+              <Mapping SourceColumn="CNIC" DataSetColumn="CNIC" />
+              <Mapping SourceColumn="WattanCard" DataSetColumn="WattanCard" />
+              <Mapping SourceColumn="Village" DataSetColumn="Village" />
+              <Mapping SourceColumn="Tribe" DataSetColumn="Tribe" />
+              <Mapping SourceColumn="TimeIn" DataSetColumn="TimeIn" />
+              <Mapping SourceColumn="TimeOut" DataSetColumn="TimeOut" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+              <Mapping SourceColumn="PicPath" DataSetColumn="PicPath" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillBy" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillBy">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Name, Father, CNIC, WattanCard, Village, Tribe, TimeIn, TimeOut, Date, PicPath
+FROM            EntryDps
+ORDER BY Village DESC</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy1" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy1" GeneratorSourceName="FillBy1" GetMethodModifier="Public" GetMethodName="GetDataBy1" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy1" UserSourceName="FillBy1">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Name, Father, CNIC, WattanCard, Village, Tribe, TimeIn, TimeOut, Date, PicPath
+FROM            EntryDps
+WHERE        (Village = @Village)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Village" ColumnName="Village" DataSourceName="SWA.dbo.EntryDps" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Village" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="Village" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy2" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy2" GeneratorSourceName="FillBy2" GetMethodModifier="Public" GetMethodName="GetDataBy2" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy2" UserSourceName="FillBy2">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Name, Father, CNIC, WattanCard, Village, Tribe, TimeIn, [TimeOut], [Date], PicPath
+FROM            EntryDps
+WHERE        (CNIC = @CNIC) AND [TimeOut] != '1/1/0001 12:00:00 AM'</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="CNIC" ColumnName="CNIC" DataSourceName="SWA.dbo.EntryDps" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy3" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy3" GeneratorSourceName="FillBy3" GetMethodModifier="Public" GetMethodName="GetDataBy3" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy3" UserSourceName="FillBy3">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Name, Father, CNIC, WattanCard, Village, Tribe, TimeIn, TimeOut, Date, PicPath
+FROM            EntryDps
+WHERE        (WattanCard = @Wattan) and [TimeOut] != '1/1/0001 12:00:00 AM'</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Wattan" ColumnName="WattanCard" DataSourceName="SWA.dbo.EntryDps" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Wattan" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="WattanCard" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EntryVehTableAdapter" GeneratorDataComponentClassName="EntryVehTableAdapter" Name="EntryVeh" UserDataComponentName="EntryVehTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryVeh" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [EntryVeh] WHERE (([Id] = @Original_Id) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [EntryVeh] ([VehNo], [VehType], [CNIC], [DriverName], [Father], [EntryTime], [ExitTime], [Date], [Path]) VALUES (@VehNo, @VehType, @CNIC, @DriverName, @Father, @EntryTime, @ExitTime, @Date, @Path);
+SELECT Id, VehNo, VehType, CNIC, DriverName, Father, EntryTime, ExitTime, Date, Path FROM EntryVeh WHERE (Id = SCOPE_IDENTITY())</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VehNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VehNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VehType" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VehType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DriverName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DriverName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@EntryTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="EntryTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ExitTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ExitTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@Path" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="Path" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        EntryVeh.*
+FROM            EntryVeh</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [EntryVeh] SET [VehNo] = @VehNo, [VehType] = @VehType, [CNIC] = @CNIC, [DriverName] = @DriverName, [Father] = @Father, [EntryTime] = @EntryTime, [ExitTime] = @ExitTime, [Date] = @Date, [Path] = @Path WHERE (([Id] = @Original_Id) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)));
+SELECT Id, VehNo, VehType, CNIC, DriverName, Father, EntryTime, ExitTime, Date, Path FROM EntryVeh WHERE (Id = @Id)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VehNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VehNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VehType" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VehType" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DriverName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DriverName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@EntryTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="EntryTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ExitTime" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ExitTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@Path" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="Path" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Id" ColumnName="Id" DataSourceName="SWA.dbo.EntryVeh" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="VehNo" DataSetColumn="VehNo" />
+              <Mapping SourceColumn="VehType" DataSetColumn="VehType" />
+              <Mapping SourceColumn="CNIC" DataSetColumn="CNIC" />
+              <Mapping SourceColumn="DriverName" DataSetColumn="DriverName" />
+              <Mapping SourceColumn="Father" DataSetColumn="Father" />
+              <Mapping SourceColumn="EntryTime" DataSetColumn="EntryTime" />
+              <Mapping SourceColumn="ExitTime" DataSetColumn="ExitTime" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+              <Mapping SourceColumn="Path" DataSetColumn="Path" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryVeh" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillBy" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillBy">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, VehNo, VehType, CNIC, DriverName, Father, EntryTime, ExitTime, Date, Path
+FROM            EntryVeh
+WHERE        (ExitTime BETWEEN @Exit AND @Entry)
+ORDER BY ExitTime DESC</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Exit" ColumnName="ExitTime" DataSourceName="SWA.dbo.EntryVeh" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Exit" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="ExitTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="Entry" ColumnName="ExitTime" DataSourceName="SWA.dbo.EntryVeh" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@Entry" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="ExitTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.EntryVeh" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy1" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy1" GeneratorSourceName="FillBy1" GetMethodModifier="Public" GetMethodName="GetDataBy1" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy1" UserSourceName="FillBy1">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, VehNo, VehType, CNIC, DriverName, Father, EntryTime, ExitTime, Date, Path
+FROM            EntryVeh
+WHERE        (VehNo = @VehNo)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="VehNo" ColumnName="VehNo" DataSourceName="SWA.dbo.EntryVeh" DataTypeServer="nvarchar(MAX)" DbType="String" Direction="Input" ParameterName="@VehNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="2147483647" SourceColumn="VehNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="AddDpsTableAdapter" GeneratorDataComponentClassName="AddDpsTableAdapter" Name="AddDps" UserDataComponentName="AddDpsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.AddDps" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [AddDps] WHERE (([Id] = @Original_Id) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [AddDps] ([CNIC], [Name], [Father], [DOB], [WattanCard], [Village], [Tribe], [NoofWives], [SonOverEight], [SonUnderEight], [DaughterOverEight], [DaughterUnderEight], [Remarks], [EnteryDate], [ExitDate], [Status], [Path], [Date]) VALUES (@CNIC, @Name, @Father, @DOB, @WattanCard, @Village, @Tribe, @NoofWives, @SonOverEight, @SonUnderEight, @DaughterOverEight, @DaughterUnderEight, @Remarks, @EnteryDate, @ExitDate, @Status, @Path, @Date);
+SELECT Id, CNIC, Name, Father, DOB, WattanCard, Village, Tribe, NoofWives, SonOverEight, SonUnderEight, DaughterOverEight, DaughterUnderEight, Remarks, EnteryDate, ExitDate, Status, Path, Date FROM AddDps WHERE (Id = SCOPE_IDENTITY()) ORDER BY Village DESC</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Name" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Name" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DOB" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DOB" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@WattanCard" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="WattanCard" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Village" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Village" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Tribe" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Tribe" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@NoofWives" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="NoofWives" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@SonOverEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="SonOverEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@SonUnderEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="SonUnderEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DaughterOverEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DaughterOverEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DaughterUnderEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DaughterUnderEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Remarks" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Remarks" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@EnteryDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="EnteryDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ExitDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ExitDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Status" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Status" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@Path" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="Path" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, CNIC, Name, Father, DOB, WattanCard, Village, Tribe, NoofWives, SonOverEight, SonUnderEight, DaughterOverEight, DaughterUnderEight, Remarks, EnteryDate, 
+                         ExitDate, Status, Path, Date
+FROM            AddDps
+WHERE        (Status = 'Unverified')
+ORDER BY Village DESC</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [AddDps] SET [CNIC] = @CNIC, [Name] = @Name, [Father] = @Father, [DOB] = @DOB, [WattanCard] = @WattanCard, [Village] = @Village, [Tribe] = @Tribe, [NoofWives] = @NoofWives, [SonOverEight] = @SonOverEight, [SonUnderEight] = @SonUnderEight, [DaughterOverEight] = @DaughterOverEight, [DaughterUnderEight] = @DaughterUnderEight, [Remarks] = @Remarks, [EnteryDate] = @EnteryDate, [ExitDate] = @ExitDate, [Status] = @Status, [Path] = @Path, [Date] = @Date WHERE (([Id] = @Original_Id) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)));
+SELECT Id, CNIC, Name, Father, DOB, WattanCard, Village, Tribe, NoofWives, SonOverEight, SonUnderEight, DaughterOverEight, DaughterUnderEight, Remarks, EnteryDate, ExitDate, Status, Path, Date FROM AddDps WHERE (Id = @Id) ORDER BY Village DESC</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Name" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Name" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DOB" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DOB" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@WattanCard" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="WattanCard" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Village" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Village" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Tribe" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Tribe" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@NoofWives" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="NoofWives" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@SonOverEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="SonOverEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@SonUnderEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="SonUnderEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DaughterOverEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DaughterOverEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@DaughterUnderEight" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="DaughterUnderEight" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Remarks" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Remarks" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@EnteryDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="EnteryDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ExitDate" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ExitDate" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Status" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Status" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@Path" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="Path" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Id" ColumnName="Id" DataSourceName="SWA.dbo.AddDps" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="CNIC" DataSetColumn="CNIC" />
+              <Mapping SourceColumn="Name" DataSetColumn="Name" />
+              <Mapping SourceColumn="Father" DataSetColumn="Father" />
+              <Mapping SourceColumn="DOB" DataSetColumn="DOB" />
+              <Mapping SourceColumn="WattanCard" DataSetColumn="WattanCard" />
+              <Mapping SourceColumn="Village" DataSetColumn="Village" />
+              <Mapping SourceColumn="Tribe" DataSetColumn="Tribe" />
+              <Mapping SourceColumn="NoofWives" DataSetColumn="NoofWives" />
+              <Mapping SourceColumn="SonOverEight" DataSetColumn="SonOverEight" />
+              <Mapping SourceColumn="SonUnderEight" DataSetColumn="SonUnderEight" />
+              <Mapping SourceColumn="DaughterOverEight" DataSetColumn="DaughterOverEight" />
+              <Mapping SourceColumn="DaughterUnderEight" DataSetColumn="DaughterUnderEight" />
+              <Mapping SourceColumn="Remarks" DataSetColumn="Remarks" />
+              <Mapping SourceColumn="EnteryDate" DataSetColumn="EnteryDate" />
+              <Mapping SourceColumn="ExitDate" DataSetColumn="ExitDate" />
+              <Mapping SourceColumn="Status" DataSetColumn="Status" />
+              <Mapping SourceColumn="Path" DataSetColumn="Path" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EntryRahdariTableAdapter" GeneratorDataComponentClassName="EntryRahdariTableAdapter" Name="EntryRahdari" UserDataComponentName="EntryRahdariTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString1 (Settings)" DbObjectName="SWA.dbo.EntryRahdari" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [EntryRahdari] ([Id], [PassNo], [CNIC], [Name], [Father], [Department], [ProcedingTo], [Days], [DateIn], [DateOut]) VALUES (@Id, @PassNo, @CNIC, @Name, @Father, @Department, @ProcedingTo, @Days, @DateIn, @DateOut)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@PassNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="PassNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Name" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Name" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Department" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Department" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ProcedingTo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcedingTo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Days" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Days" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@DateIn" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@DateOut" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="DateOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, PassNo, CNIC, Name, Father, Department, ProcedingTo, Days, DateIn, DateOut
+FROM            EntryRahdari
+WHERE        (DateIn BETWEEN @d AND @c)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="d" ColumnName="DateIn" DataSourceName="SWA.dbo.EntryRahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@d" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="c" ColumnName="DateIn" DataSourceName="SWA.dbo.EntryRahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@c" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="PassNo" DataSetColumn="PassNo" />
+              <Mapping SourceColumn="CNIC" DataSetColumn="CNIC" />
+              <Mapping SourceColumn="Name" DataSetColumn="Name" />
+              <Mapping SourceColumn="Father" DataSetColumn="Father" />
+              <Mapping SourceColumn="Department" DataSetColumn="Department" />
+              <Mapping SourceColumn="ProcedingTo" DataSetColumn="ProcedingTo" />
+              <Mapping SourceColumn="Days" DataSetColumn="Days" />
+              <Mapping SourceColumn="DateIn" DataSetColumn="DateIn" />
+              <Mapping SourceColumn="DateOut" DataSetColumn="DateOut" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="SWAConnectionString1 (Settings)" DbObjectName="SWA.dbo.EntryRahdari" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillBy" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillBy">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, PassNo, CNIC, Name, Father, Department, ProcedingTo, Days, DateIn, DateOut
+FROM            EntryRahdari
+WHERE        (DateOut BETWEEN @d AND @c)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="d" ColumnName="DateOut" DataSourceName="SWA.dbo.EntryRahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@d" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="c" ColumnName="DateOut" DataSourceName="SWA.dbo.EntryRahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@c" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="RahdariTableAdapter" GeneratorDataComponentClassName="RahdariTableAdapter" Name="Rahdari" UserDataComponentName="RahdariTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString1 (Settings)" DbObjectName="SWA.dbo.Rahdari" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [Rahdari] ([Id], [CNIC], [Name], [Father], [Department], [ProcedingTo], [Days], [DateIn], [DateOut], [ValidUpto], [Address], [VisitorPassNo], [VehicleNo], [NoofIndividual], [Remarks], [ExitDateTime], [Path]) VALUES (@Id, @CNIC, @Name, @Father, @Department, @ProcedingTo, @Days, @DateIn, @DateOut, @ValidUpto, @Address, @VisitorPassNo, @VehicleNo, @NoofIndividual, @Remarks, @ExitDateTime, @Path)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@CNIC" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="CNIC" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Name" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Name" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Father" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Father" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Department" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Department" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ProcedingTo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ProcedingTo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Days" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Days" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@DateIn" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@DateOut" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateOut" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@ValidUpto" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="ValidUpto" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Address" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Address" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VisitorPassNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VisitorPassNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@VehicleNo" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="VehicleNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@NoofIndividual" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="NoofIndividual" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Remarks" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Remarks" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ExitDateTime" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="ExitDateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="@Path" Precision="0" ProviderType="Image" Scale="0" Size="0" SourceColumn="Path" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, CNIC, Name, Father, Department, ProcedingTo, Days, DateIn, DateOut, ValidUpto, Address, VisitorPassNo, VehicleNo, NoofIndividual, Remarks, ExitDateTime, 
+                         Path
+FROM            Rahdari
+WHERE        (ValidUpto BETWEEN @d AND @c)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="d" ColumnName="ValidUpto" DataSourceName="SWA.dbo.Rahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@d" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="ValidUpto" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="c" ColumnName="ValidUpto" DataSourceName="SWA.dbo.Rahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@c" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="ValidUpto" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="CNIC" DataSetColumn="CNIC" />
+              <Mapping SourceColumn="Name" DataSetColumn="Name" />
+              <Mapping SourceColumn="Father" DataSetColumn="Father" />
+              <Mapping SourceColumn="Department" DataSetColumn="Department" />
+              <Mapping SourceColumn="ProcedingTo" DataSetColumn="ProcedingTo" />
+              <Mapping SourceColumn="Days" DataSetColumn="Days" />
+              <Mapping SourceColumn="DateIn" DataSetColumn="DateIn" />
+              <Mapping SourceColumn="DateOut" DataSetColumn="DateOut" />
+              <Mapping SourceColumn="ValidUpto" DataSetColumn="ValidUpto" />
+              <Mapping SourceColumn="Address" DataSetColumn="Address" />
+              <Mapping SourceColumn="VisitorPassNo" DataSetColumn="VisitorPassNo" />
+              <Mapping SourceColumn="VehicleNo" DataSetColumn="VehicleNo" />
+              <Mapping SourceColumn="NoofIndividual" DataSetColumn="NoofIndividual" />
+              <Mapping SourceColumn="Remarks" DataSetColumn="Remarks" />
+              <Mapping SourceColumn="ExitDateTime" DataSetColumn="ExitDateTime" />
+              <Mapping SourceColumn="Path" DataSetColumn="Path" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="SWAConnectionString1 (Settings)" DbObjectName="SWA.dbo.Rahdari" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="FillBy" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetDataBy" GeneratorSourceName="FillBy" GetMethodModifier="Public" GetMethodName="GetDataBy" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillBy">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, CNIC, Name, Father, Department, ProcedingTo, Days, DateIn, DateOut, ValidUpto, Address, VisitorPassNo, VehicleNo, NoofIndividual, Remarks, ExitDateTime, 
+                         Path
+FROM            Rahdari
+WHERE        (DateIn BETWEEN @da AND @ca)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="da" ColumnName="DateIn" DataSourceName="SWA.dbo.Rahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@da" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="ca" ColumnName="DateIn" DataSourceName="SWA.dbo.Rahdari" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@ca" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="DateIn" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="MilitaryVehicleTableAdapter" GeneratorDataComponentClassName="MilitaryVehicleTableAdapter" Name="MilitaryVehicle" UserDataComponentName="MilitaryVehicleTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SWAConnectionString (Settings)" DbObjectName="SWA.dbo.MilitaryVehicle" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [MilitaryVehicle] WHERE (([Id] = @Original_Id) AND ((@IsNull_Officers = 1 AND [Officers] IS NULL) OR ([Officers] = @Original_Officers)) AND ((@IsNull_JCOs = 1 AND [JCOs] IS NULL) OR ([JCOs] = @Original_JCOs)) AND ((@IsNull_Soldiers = 1 AND [Soldiers] IS NULL) OR ([Soldiers] = @Original_Soldiers)) AND ((@IsNull_FiveTon = 1 AND [FiveTon] IS NULL) OR ([FiveTon] = @Original_FiveTon)) AND ((@IsNull_DCabin = 1 AND [DCabin] IS NULL) OR ([DCabin] = @Original_DCabin)) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)) AND ((@IsNull_CivilVehicle = 1 AND [CivilVehicle] IS NULL) OR ([CivilVehicle] = @Original_CivilVehicle)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO [MilitaryVehicle] ([ConvoyName], [Officers], [JCOs], [Soldiers], [FiveTon], [DCabin], [Remarks], [Date], [ComanderName], [CivilVehicle]) VALUES (@ConvoyName, @Officers, @JCOs, @Soldiers, @FiveTon, @DCabin, @Remarks, @Date, @ComanderName, @CivilVehicle);
+SELECT Id, ConvoyName, Officers, JCOs, Soldiers, FiveTon, DCabin, Remarks, Date, ComanderName, CivilVehicle FROM MilitaryVehicle WHERE (Id = SCOPE_IDENTITY())</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ConvoyName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ConvoyName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Remarks" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Remarks" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ComanderName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ComanderName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Id, ConvoyName, Officers, JCOs, Soldiers, FiveTon, DCabin, Remarks, Date, ComanderName, CivilVehicle
+FROM            MilitaryVehicle
+WHERE        (Date BETWEEN @d AND @c)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="d" ColumnName="Date" DataSourceName="SWA.dbo.MilitaryVehicle" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@d" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="c" ColumnName="Date" DataSourceName="SWA.dbo.MilitaryVehicle" DataTypeServer="date" DbType="AnsiString" Direction="Input" ParameterName="@c" Precision="0" ProviderType="Date" Scale="0" Size="3" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [MilitaryVehicle] SET [ConvoyName] = @ConvoyName, [Officers] = @Officers, [JCOs] = @JCOs, [Soldiers] = @Soldiers, [FiveTon] = @FiveTon, [DCabin] = @DCabin, [Remarks] = @Remarks, [Date] = @Date, [ComanderName] = @ComanderName, [CivilVehicle] = @CivilVehicle WHERE (([Id] = @Original_Id) AND ((@IsNull_Officers = 1 AND [Officers] IS NULL) OR ([Officers] = @Original_Officers)) AND ((@IsNull_JCOs = 1 AND [JCOs] IS NULL) OR ([JCOs] = @Original_JCOs)) AND ((@IsNull_Soldiers = 1 AND [Soldiers] IS NULL) OR ([Soldiers] = @Original_Soldiers)) AND ((@IsNull_FiveTon = 1 AND [FiveTon] IS NULL) OR ([FiveTon] = @Original_FiveTon)) AND ((@IsNull_DCabin = 1 AND [DCabin] IS NULL) OR ([DCabin] = @Original_DCabin)) AND ((@IsNull_Date = 1 AND [Date] IS NULL) OR ([Date] = @Original_Date)) AND ((@IsNull_CivilVehicle = 1 AND [CivilVehicle] IS NULL) OR ([CivilVehicle] = @Original_CivilVehicle)));
+SELECT Id, ConvoyName, Officers, JCOs, Soldiers, FiveTon, DCabin, Remarks, Date, ComanderName, CivilVehicle FROM MilitaryVehicle WHERE (Id = @Id)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ConvoyName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ConvoyName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Remarks" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="Remarks" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@ComanderName" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="ComanderName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Id" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Officers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Officers" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_JCOs" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="JCOs" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_Soldiers" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Soldiers" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_FiveTon" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="FiveTon" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_DCabin" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="DCabin" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_Date" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Date" Direction="Input" ParameterName="@Original_Date" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="Date" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@IsNull_CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@Original_CivilVehicle" Precision="0" ProviderType="Int" Scale="0" Size="0" SourceColumn="CivilVehicle" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Id" ColumnName="Id" DataSourceName="SWA.dbo.MilitaryVehicle" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@Id" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="Id" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="ConvoyName" DataSetColumn="ConvoyName" />
+              <Mapping SourceColumn="Officers" DataSetColumn="Officers" />
+              <Mapping SourceColumn="JCOs" DataSetColumn="JCOs" />
+              <Mapping SourceColumn="Soldiers" DataSetColumn="Soldiers" />
+              <Mapping SourceColumn="FiveTon" DataSetColumn="FiveTon" />
+              <Mapping SourceColumn="DCabin" DataSetColumn="DCabin" />
+              <Mapping SourceColumn="Remarks" DataSetColumn="Remarks" />
+              <Mapping SourceColumn="Date" DataSetColumn="Date" />
+              <Mapping SourceColumn="ComanderName" DataSetColumn="ComanderName" />
+              <Mapping SourceColumn="CivilVehicle" DataSetColumn="CivilVehicle" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSWA" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetSWA" msprop:Generator_UserDSName="DataSetSWA">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent" msprop:Generator_RowClassName="DataTable1Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Hiace" msprop:Generator_ColumnVarNameInTable="columnHiace" msprop:Generator_ColumnPropNameInRow="Hiace" msprop:Generator_ColumnPropNameInTable="HiaceColumn" msprop:Generator_UserColumnName="Hiace" type="xs:int" minOccurs="0" />
+              <xs:element name="Truck" msprop:Generator_ColumnVarNameInTable="columnTruck" msprop:Generator_ColumnPropNameInRow="Truck" msprop:Generator_ColumnPropNameInTable="TruckColumn" msprop:Generator_UserColumnName="Truck" type="xs:int" minOccurs="0" />
+              <xs:element name="Car" msprop:Generator_ColumnVarNameInTable="columnCar" msprop:Generator_ColumnPropNameInRow="Car" msprop:Generator_ColumnPropNameInTable="CarColumn" msprop:Generator_UserColumnName="Car" type="xs:int" minOccurs="0" />
+              <xs:element name="MotorCycle" msprop:Generator_ColumnVarNameInTable="columnMotorCycle" msprop:Generator_ColumnPropNameInRow="MotorCycle" msprop:Generator_ColumnPropNameInTable="MotorCycleColumn" msprop:Generator_UserColumnName="MotorCycle" type="xs:int" minOccurs="0" />
+              <xs:element name="Tractor" msprop:Generator_ColumnVarNameInTable="columnTractor" msprop:Generator_ColumnPropNameInRow="Tractor" msprop:Generator_ColumnPropNameInTable="TractorColumn" msprop:Generator_UserColumnName="Tractor" type="xs:int" minOccurs="0" />
+              <xs:element name="Bus" msprop:Generator_ColumnVarNameInTable="columnBus" msprop:Generator_ColumnPropNameInRow="Bus" msprop:Generator_ColumnPropNameInTable="BusColumn" msprop:Generator_UserColumnName="Bus" type="xs:int" minOccurs="0" />
+              <xs:element name="Datsun" msprop:Generator_ColumnVarNameInTable="columnDatsun" msprop:Generator_ColumnPropNameInRow="Datsun" msprop:Generator_ColumnPropNameInTable="DatsunColumn" msprop:Generator_UserColumnName="Datsun" type="xs:int" minOccurs="0" />
+              <xs:element name="FWO" msprop:Generator_ColumnVarNameInTable="columnFWO" msprop:Generator_ColumnPropNameInRow="FWO" msprop:Generator_ColumnPropNameInTable="FWOColumn" msprop:Generator_UserColumnName="FWO" type="xs:int" minOccurs="0" />
+              <xs:element name="MilitaryVehicle" msprop:Generator_ColumnVarNameInTable="columnMilitaryVehicle" msprop:Generator_ColumnPropNameInRow="MilitaryVehicle" msprop:Generator_ColumnPropNameInTable="MilitaryVehicleColumn" msprop:Generator_UserColumnName="MilitaryVehicle" type="xs:int" minOccurs="0" />
+              <xs:element name="Men" msprop:Generator_ColumnVarNameInTable="columnMen" msprop:Generator_ColumnPropNameInRow="Men" msprop:Generator_ColumnPropNameInTable="MenColumn" msprop:Generator_UserColumnName="Men" type="xs:int" minOccurs="0" />
+              <xs:element name="Women" msprop:Generator_ColumnVarNameInTable="columnWomen" msprop:Generator_ColumnPropNameInRow="Women" msprop:Generator_ColumnPropNameInTable="WomenColumn" msprop:Generator_UserColumnName="Women" type="xs:int" minOccurs="0" />
+              <xs:element name="Children" msprop:Generator_ColumnVarNameInTable="columnChildren" msprop:Generator_ColumnPropNameInRow="Children" msprop:Generator_ColumnPropNameInTable="ChildrenColumn" msprop:Generator_UserColumnName="Children" type="xs:int" minOccurs="0" />
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Id1" msprop:Generator_ColumnVarNameInTable="columnId1" msprop:Generator_ColumnPropNameInRow="Id1" msprop:Generator_ColumnPropNameInTable="Id1Column" msprop:Generator_UserColumnName="Id1" type="xs:int" minOccurs="0" />
+              <xs:element name="Hiace1" msprop:Generator_ColumnVarNameInTable="columnHiace1" msprop:Generator_ColumnPropNameInRow="Hiace1" msprop:Generator_ColumnPropNameInTable="Hiace1Column" msprop:Generator_UserColumnName="Hiace1" type="xs:int" minOccurs="0" />
+              <xs:element name="Truck1" msprop:Generator_ColumnVarNameInTable="columnTruck1" msprop:Generator_ColumnPropNameInRow="Truck1" msprop:Generator_ColumnPropNameInTable="Truck1Column" msprop:Generator_UserColumnName="Truck1" type="xs:int" minOccurs="0" />
+              <xs:element name="Car1" msprop:Generator_ColumnVarNameInTable="columnCar1" msprop:Generator_ColumnPropNameInRow="Car1" msprop:Generator_ColumnPropNameInTable="Car1Column" msprop:Generator_UserColumnName="Car1" type="xs:int" minOccurs="0" />
+              <xs:element name="MotorCycle1" msprop:Generator_ColumnVarNameInTable="columnMotorCycle1" msprop:Generator_ColumnPropNameInRow="MotorCycle1" msprop:Generator_ColumnPropNameInTable="MotorCycle1Column" msprop:Generator_UserColumnName="MotorCycle1" type="xs:int" minOccurs="0" />
+              <xs:element name="Tractor1" msprop:Generator_ColumnVarNameInTable="columnTractor1" msprop:Generator_ColumnPropNameInRow="Tractor1" msprop:Generator_ColumnPropNameInTable="Tractor1Column" msprop:Generator_UserColumnName="Tractor1" type="xs:int" minOccurs="0" />
+              <xs:element name="Bus1" msprop:Generator_ColumnVarNameInTable="columnBus1" msprop:Generator_ColumnPropNameInRow="Bus1" msprop:Generator_ColumnPropNameInTable="Bus1Column" msprop:Generator_UserColumnName="Bus1" type="xs:int" minOccurs="0" />
+              <xs:element name="Datsun1" msprop:Generator_ColumnVarNameInTable="columnDatsun1" msprop:Generator_ColumnPropNameInRow="Datsun1" msprop:Generator_ColumnPropNameInTable="Datsun1Column" msprop:Generator_UserColumnName="Datsun1" type="xs:int" minOccurs="0" />
+              <xs:element name="FWO1" msprop:Generator_ColumnVarNameInTable="columnFWO1" msprop:Generator_ColumnPropNameInRow="FWO1" msprop:Generator_ColumnPropNameInTable="FWO1Column" msprop:Generator_UserColumnName="FWO1" type="xs:int" minOccurs="0" />
+              <xs:element name="MilitaryVehicle1" msprop:Generator_ColumnVarNameInTable="columnMilitaryVehicle1" msprop:Generator_ColumnPropNameInRow="MilitaryVehicle1" msprop:Generator_ColumnPropNameInTable="MilitaryVehicle1Column" msprop:Generator_UserColumnName="MilitaryVehicle1" type="xs:int" minOccurs="0" />
+              <xs:element name="Men1" msprop:Generator_ColumnVarNameInTable="columnMen1" msprop:Generator_ColumnPropNameInRow="Men1" msprop:Generator_ColumnPropNameInTable="Men1Column" msprop:Generator_UserColumnName="Men1" type="xs:int" minOccurs="0" />
+              <xs:element name="Women1" msprop:Generator_ColumnVarNameInTable="columnWomen1" msprop:Generator_ColumnPropNameInRow="Women1" msprop:Generator_ColumnPropNameInTable="Women1Column" msprop:Generator_UserColumnName="Women1" type="xs:int" minOccurs="0" />
+              <xs:element name="Children1" msprop:Generator_ColumnVarNameInTable="columnChildren1" msprop:Generator_ColumnPropNameInRow="Children1" msprop:Generator_ColumnPropNameInTable="Children1Column" msprop:Generator_UserColumnName="Children1" type="xs:int" minOccurs="0" />
+              <xs:element name="Date1" msprop:Generator_ColumnVarNameInTable="columnDate1" msprop:Generator_ColumnPropNameInRow="Date1" msprop:Generator_ColumnPropNameInTable="Date1Column" msprop:Generator_UserColumnName="Date1" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="EntrySummary" msprop:Generator_TableClassName="EntrySummaryDataTable" msprop:Generator_TableVarName="tableEntrySummary" msprop:Generator_TablePropName="EntrySummary" msprop:Generator_RowDeletingName="EntrySummaryRowDeleting" msprop:Generator_RowChangingName="EntrySummaryRowChanging" msprop:Generator_RowEvHandlerName="EntrySummaryRowChangeEventHandler" msprop:Generator_RowDeletedName="EntrySummaryRowDeleted" msprop:Generator_UserTableName="EntrySummary" msprop:Generator_RowChangedName="EntrySummaryRowChanged" msprop:Generator_RowEvArgName="EntrySummaryRowChangeEvent" msprop:Generator_RowClassName="EntrySummaryRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Hiace" msprop:Generator_ColumnVarNameInTable="columnHiace" msprop:Generator_ColumnPropNameInRow="Hiace" msprop:Generator_ColumnPropNameInTable="HiaceColumn" msprop:Generator_UserColumnName="Hiace" type="xs:int" minOccurs="0" />
+              <xs:element name="Truck" msprop:Generator_ColumnVarNameInTable="columnTruck" msprop:Generator_ColumnPropNameInRow="Truck" msprop:Generator_ColumnPropNameInTable="TruckColumn" msprop:Generator_UserColumnName="Truck" type="xs:int" minOccurs="0" />
+              <xs:element name="Car" msprop:Generator_ColumnVarNameInTable="columnCar" msprop:Generator_ColumnPropNameInRow="Car" msprop:Generator_ColumnPropNameInTable="CarColumn" msprop:Generator_UserColumnName="Car" type="xs:int" minOccurs="0" />
+              <xs:element name="MotorCycle" msprop:Generator_ColumnVarNameInTable="columnMotorCycle" msprop:Generator_ColumnPropNameInRow="MotorCycle" msprop:Generator_ColumnPropNameInTable="MotorCycleColumn" msprop:Generator_UserColumnName="MotorCycle" type="xs:int" minOccurs="0" />
+              <xs:element name="Tractor" msprop:Generator_ColumnVarNameInTable="columnTractor" msprop:Generator_ColumnPropNameInRow="Tractor" msprop:Generator_ColumnPropNameInTable="TractorColumn" msprop:Generator_UserColumnName="Tractor" type="xs:int" minOccurs="0" />
+              <xs:element name="Bus" msprop:Generator_ColumnVarNameInTable="columnBus" msprop:Generator_ColumnPropNameInRow="Bus" msprop:Generator_ColumnPropNameInTable="BusColumn" msprop:Generator_UserColumnName="Bus" type="xs:int" minOccurs="0" />
+              <xs:element name="Datsun" msprop:Generator_ColumnVarNameInTable="columnDatsun" msprop:Generator_ColumnPropNameInRow="Datsun" msprop:Generator_ColumnPropNameInTable="DatsunColumn" msprop:Generator_UserColumnName="Datsun" type="xs:int" minOccurs="0" />
+              <xs:element name="FWO" msprop:Generator_ColumnVarNameInTable="columnFWO" msprop:Generator_ColumnPropNameInRow="FWO" msprop:Generator_ColumnPropNameInTable="FWOColumn" msprop:Generator_UserColumnName="FWO" type="xs:int" minOccurs="0" />
+              <xs:element name="MilitaryVehicle" msprop:Generator_ColumnVarNameInTable="columnMilitaryVehicle" msprop:Generator_ColumnPropNameInRow="MilitaryVehicle" msprop:Generator_ColumnPropNameInTable="MilitaryVehicleColumn" msprop:Generator_UserColumnName="MilitaryVehicle" type="xs:int" minOccurs="0" />
+              <xs:element name="Men" msprop:Generator_ColumnVarNameInTable="columnMen" msprop:Generator_ColumnPropNameInRow="Men" msprop:Generator_ColumnPropNameInTable="MenColumn" msprop:Generator_UserColumnName="Men" type="xs:int" minOccurs="0" />
+              <xs:element name="Women" msprop:Generator_ColumnVarNameInTable="columnWomen" msprop:Generator_ColumnPropNameInRow="Women" msprop:Generator_ColumnPropNameInTable="WomenColumn" msprop:Generator_UserColumnName="Women" type="xs:int" minOccurs="0" />
+              <xs:element name="Children" msprop:Generator_ColumnVarNameInTable="columnChildren" msprop:Generator_ColumnPropNameInRow="Children" msprop:Generator_ColumnPropNameInTable="ChildrenColumn" msprop:Generator_UserColumnName="Children" type="xs:int" minOccurs="0" />
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ExitSummary" msprop:Generator_TableClassName="ExitSummaryDataTable" msprop:Generator_TableVarName="tableExitSummary" msprop:Generator_TablePropName="ExitSummary" msprop:Generator_RowDeletingName="ExitSummaryRowDeleting" msprop:Generator_RowChangingName="ExitSummaryRowChanging" msprop:Generator_RowEvHandlerName="ExitSummaryRowChangeEventHandler" msprop:Generator_RowDeletedName="ExitSummaryRowDeleted" msprop:Generator_UserTableName="ExitSummary" msprop:Generator_RowChangedName="ExitSummaryRowChanged" msprop:Generator_RowEvArgName="ExitSummaryRowChangeEvent" msprop:Generator_RowClassName="ExitSummaryRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="Hiace" msprop:Generator_ColumnVarNameInTable="columnHiace" msprop:Generator_ColumnPropNameInRow="Hiace" msprop:Generator_ColumnPropNameInTable="HiaceColumn" msprop:Generator_UserColumnName="Hiace" type="xs:int" minOccurs="0" />
+              <xs:element name="Truck" msprop:Generator_ColumnVarNameInTable="columnTruck" msprop:Generator_ColumnPropNameInRow="Truck" msprop:Generator_ColumnPropNameInTable="TruckColumn" msprop:Generator_UserColumnName="Truck" type="xs:int" minOccurs="0" />
+              <xs:element name="Car" msprop:Generator_ColumnVarNameInTable="columnCar" msprop:Generator_ColumnPropNameInRow="Car" msprop:Generator_ColumnPropNameInTable="CarColumn" msprop:Generator_UserColumnName="Car" type="xs:int" minOccurs="0" />
+              <xs:element name="MotorCycle" msprop:Generator_ColumnVarNameInTable="columnMotorCycle" msprop:Generator_ColumnPropNameInRow="MotorCycle" msprop:Generator_ColumnPropNameInTable="MotorCycleColumn" msprop:Generator_UserColumnName="MotorCycle" type="xs:int" minOccurs="0" />
+              <xs:element name="Tractor" msprop:Generator_ColumnVarNameInTable="columnTractor" msprop:Generator_ColumnPropNameInRow="Tractor" msprop:Generator_ColumnPropNameInTable="TractorColumn" msprop:Generator_UserColumnName="Tractor" type="xs:int" minOccurs="0" />
+              <xs:element name="Bus" msprop:Generator_ColumnVarNameInTable="columnBus" msprop:Generator_ColumnPropNameInRow="Bus" msprop:Generator_ColumnPropNameInTable="BusColumn" msprop:Generator_UserColumnName="Bus" type="xs:int" minOccurs="0" />
+              <xs:element name="Datsun" msprop:Generator_ColumnVarNameInTable="columnDatsun" msprop:Generator_ColumnPropNameInRow="Datsun" msprop:Generator_ColumnPropNameInTable="DatsunColumn" msprop:Generator_UserColumnName="Datsun" type="xs:int" minOccurs="0" />
+              <xs:element name="FWO" msprop:Generator_ColumnVarNameInTable="columnFWO" msprop:Generator_ColumnPropNameInRow="FWO" msprop:Generator_ColumnPropNameInTable="FWOColumn" msprop:Generator_UserColumnName="FWO" type="xs:int" minOccurs="0" />
+              <xs:element name="MilitaryVehicle" msprop:Generator_ColumnVarNameInTable="columnMilitaryVehicle" msprop:Generator_ColumnPropNameInRow="MilitaryVehicle" msprop:Generator_ColumnPropNameInTable="MilitaryVehicleColumn" msprop:Generator_UserColumnName="MilitaryVehicle" type="xs:int" minOccurs="0" />
+              <xs:element name="Men" msprop:Generator_ColumnVarNameInTable="columnMen" msprop:Generator_ColumnPropNameInRow="Men" msprop:Generator_ColumnPropNameInTable="MenColumn" msprop:Generator_UserColumnName="Men" type="xs:int" minOccurs="0" />
+              <xs:element name="Women" msprop:Generator_ColumnVarNameInTable="columnWomen" msprop:Generator_ColumnPropNameInRow="Women" msprop:Generator_ColumnPropNameInTable="WomenColumn" msprop:Generator_UserColumnName="Women" type="xs:int" minOccurs="0" />
+              <xs:element name="Children" msprop:Generator_ColumnVarNameInTable="columnChildren" msprop:Generator_ColumnPropNameInRow="Children" msprop:Generator_ColumnPropNameInTable="ChildrenColumn" msprop:Generator_UserColumnName="Children" type="xs:int" minOccurs="0" />
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="EntryDps" msprop:Generator_TableClassName="EntryDpsDataTable" msprop:Generator_TableVarName="tableEntryDps" msprop:Generator_TablePropName="EntryDps" msprop:Generator_RowDeletingName="EntryDpsRowDeleting" msprop:Generator_RowChangingName="EntryDpsRowChanging" msprop:Generator_RowEvHandlerName="EntryDpsRowChangeEventHandler" msprop:Generator_RowDeletedName="EntryDpsRowDeleted" msprop:Generator_UserTableName="EntryDps" msprop:Generator_RowChangedName="EntryDpsRowChanged" msprop:Generator_RowEvArgName="EntryDpsRowChangeEvent" msprop:Generator_RowClassName="EntryDpsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Father" msprop:Generator_ColumnVarNameInTable="columnFather" msprop:Generator_ColumnPropNameInRow="Father" msprop:Generator_ColumnPropNameInTable="FatherColumn" msprop:Generator_UserColumnName="Father" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CNIC" msprop:Generator_ColumnVarNameInTable="columnCNIC" msprop:Generator_ColumnPropNameInRow="CNIC" msprop:Generator_ColumnPropNameInTable="CNICColumn" msprop:Generator_UserColumnName="CNIC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="WattanCard" msprop:Generator_ColumnVarNameInTable="columnWattanCard" msprop:Generator_ColumnPropNameInRow="WattanCard" msprop:Generator_ColumnPropNameInTable="WattanCardColumn" msprop:Generator_UserColumnName="WattanCard" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Village" msprop:Generator_ColumnVarNameInTable="columnVillage" msprop:Generator_ColumnPropNameInRow="Village" msprop:Generator_ColumnPropNameInTable="VillageColumn" msprop:Generator_UserColumnName="Village" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tribe" msprop:Generator_ColumnVarNameInTable="columnTribe" msprop:Generator_ColumnPropNameInRow="Tribe" msprop:Generator_ColumnPropNameInTable="TribeColumn" msprop:Generator_UserColumnName="Tribe" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TimeIn" msprop:Generator_ColumnVarNameInTable="columnTimeIn" msprop:Generator_ColumnPropNameInRow="TimeIn" msprop:Generator_ColumnPropNameInTable="TimeInColumn" msprop:Generator_UserColumnName="TimeIn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TimeOut" msprop:Generator_ColumnVarNameInTable="columnTimeOut" msprop:Generator_ColumnPropNameInRow="TimeOut" msprop:Generator_ColumnPropNameInTable="TimeOutColumn" msprop:Generator_UserColumnName="TimeOut" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="PicPath" msprop:Generator_ColumnVarNameInTable="columnPicPath" msprop:Generator_ColumnPropNameInRow="PicPath" msprop:Generator_ColumnPropNameInTable="PicPathColumn" msprop:Generator_UserColumnName="PicPath" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="EntryVeh" msprop:Generator_TableClassName="EntryVehDataTable" msprop:Generator_TableVarName="tableEntryVeh" msprop:Generator_TablePropName="EntryVeh" msprop:Generator_RowDeletingName="EntryVehRowDeleting" msprop:Generator_RowChangingName="EntryVehRowChanging" msprop:Generator_RowEvHandlerName="EntryVehRowChangeEventHandler" msprop:Generator_RowDeletedName="EntryVehRowDeleted" msprop:Generator_UserTableName="EntryVeh" msprop:Generator_RowChangedName="EntryVehRowChanged" msprop:Generator_RowEvArgName="EntryVehRowChangeEvent" msprop:Generator_RowClassName="EntryVehRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="VehNo" msprop:Generator_ColumnVarNameInTable="columnVehNo" msprop:Generator_ColumnPropNameInRow="VehNo" msprop:Generator_ColumnPropNameInTable="VehNoColumn" msprop:Generator_UserColumnName="VehNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VehType" msprop:Generator_ColumnVarNameInTable="columnVehType" msprop:Generator_ColumnPropNameInRow="VehType" msprop:Generator_ColumnPropNameInTable="VehTypeColumn" msprop:Generator_UserColumnName="VehType" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CNIC" msprop:Generator_ColumnVarNameInTable="columnCNIC" msprop:Generator_ColumnPropNameInRow="CNIC" msprop:Generator_ColumnPropNameInTable="CNICColumn" msprop:Generator_UserColumnName="CNIC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DriverName" msprop:Generator_ColumnVarNameInTable="columnDriverName" msprop:Generator_ColumnPropNameInRow="DriverName" msprop:Generator_ColumnPropNameInTable="DriverNameColumn" msprop:Generator_UserColumnName="DriverName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Father" msprop:Generator_ColumnVarNameInTable="columnFather" msprop:Generator_ColumnPropNameInRow="Father" msprop:Generator_ColumnPropNameInTable="FatherColumn" msprop:Generator_UserColumnName="Father" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EntryTime" msprop:Generator_ColumnVarNameInTable="columnEntryTime" msprop:Generator_ColumnPropNameInRow="EntryTime" msprop:Generator_ColumnPropNameInTable="EntryTimeColumn" msprop:Generator_UserColumnName="EntryTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ExitTime" msprop:Generator_ColumnVarNameInTable="columnExitTime" msprop:Generator_ColumnPropNameInRow="ExitTime" msprop:Generator_ColumnPropNameInTable="ExitTimeColumn" msprop:Generator_UserColumnName="ExitTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Path" msprop:Generator_ColumnVarNameInTable="columnPath" msprop:Generator_ColumnPropNameInRow="Path" msprop:Generator_ColumnPropNameInTable="PathColumn" msprop:Generator_UserColumnName="Path" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AddDps" msprop:Generator_TableClassName="AddDpsDataTable" msprop:Generator_TableVarName="tableAddDps" msprop:Generator_TablePropName="AddDps" msprop:Generator_RowDeletingName="AddDpsRowDeleting" msprop:Generator_RowChangingName="AddDpsRowChanging" msprop:Generator_RowEvHandlerName="AddDpsRowChangeEventHandler" msprop:Generator_RowDeletedName="AddDpsRowDeleted" msprop:Generator_UserTableName="AddDps" msprop:Generator_RowChangedName="AddDpsRowChanged" msprop:Generator_RowEvArgName="AddDpsRowChangeEvent" msprop:Generator_RowClassName="AddDpsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="CNIC" msprop:Generator_ColumnVarNameInTable="columnCNIC" msprop:Generator_ColumnPropNameInRow="CNIC" msprop:Generator_ColumnPropNameInTable="CNICColumn" msprop:Generator_UserColumnName="CNIC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Father" msprop:Generator_ColumnVarNameInTable="columnFather" msprop:Generator_ColumnPropNameInRow="Father" msprop:Generator_ColumnPropNameInTable="FatherColumn" msprop:Generator_UserColumnName="Father" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DOB" msprop:Generator_ColumnVarNameInTable="columnDOB" msprop:Generator_ColumnPropNameInRow="DOB" msprop:Generator_ColumnPropNameInTable="DOBColumn" msprop:Generator_UserColumnName="DOB" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="WattanCard" msprop:Generator_ColumnVarNameInTable="columnWattanCard" msprop:Generator_ColumnPropNameInRow="WattanCard" msprop:Generator_ColumnPropNameInTable="WattanCardColumn" msprop:Generator_UserColumnName="WattanCard" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Village" msprop:Generator_ColumnVarNameInTable="columnVillage" msprop:Generator_ColumnPropNameInRow="Village" msprop:Generator_ColumnPropNameInTable="VillageColumn" msprop:Generator_UserColumnName="Village" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tribe" msprop:Generator_ColumnVarNameInTable="columnTribe" msprop:Generator_ColumnPropNameInRow="Tribe" msprop:Generator_ColumnPropNameInTable="TribeColumn" msprop:Generator_UserColumnName="Tribe" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NoofWives" msprop:Generator_ColumnVarNameInTable="columnNoofWives" msprop:Generator_ColumnPropNameInRow="NoofWives" msprop:Generator_ColumnPropNameInTable="NoofWivesColumn" msprop:Generator_UserColumnName="NoofWives" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SonOverEight" msprop:Generator_ColumnVarNameInTable="columnSonOverEight" msprop:Generator_ColumnPropNameInRow="SonOverEight" msprop:Generator_ColumnPropNameInTable="SonOverEightColumn" msprop:Generator_UserColumnName="SonOverEight" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SonUnderEight" msprop:Generator_ColumnVarNameInTable="columnSonUnderEight" msprop:Generator_ColumnPropNameInRow="SonUnderEight" msprop:Generator_ColumnPropNameInTable="SonUnderEightColumn" msprop:Generator_UserColumnName="SonUnderEight" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DaughterOverEight" msprop:Generator_ColumnVarNameInTable="columnDaughterOverEight" msprop:Generator_ColumnPropNameInRow="DaughterOverEight" msprop:Generator_ColumnPropNameInTable="DaughterOverEightColumn" msprop:Generator_UserColumnName="DaughterOverEight" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DaughterUnderEight" msprop:Generator_ColumnVarNameInTable="columnDaughterUnderEight" msprop:Generator_ColumnPropNameInRow="DaughterUnderEight" msprop:Generator_ColumnPropNameInTable="DaughterUnderEightColumn" msprop:Generator_UserColumnName="DaughterUnderEight" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EnteryDate" msprop:Generator_ColumnVarNameInTable="columnEnteryDate" msprop:Generator_ColumnPropNameInRow="EnteryDate" msprop:Generator_ColumnPropNameInTable="EnteryDateColumn" msprop:Generator_UserColumnName="EnteryDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ExitDate" msprop:Generator_ColumnVarNameInTable="columnExitDate" msprop:Generator_ColumnPropNameInRow="ExitDate" msprop:Generator_ColumnPropNameInTable="ExitDateColumn" msprop:Generator_UserColumnName="ExitDate" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Path" msprop:Generator_ColumnVarNameInTable="columnPath" msprop:Generator_ColumnPropNameInRow="Path" msprop:Generator_ColumnPropNameInTable="PathColumn" msprop:Generator_UserColumnName="Path" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="EntryRahdari" msprop:Generator_TableClassName="EntryRahdariDataTable" msprop:Generator_TableVarName="tableEntryRahdari" msprop:Generator_RowChangedName="EntryRahdariRowChanged" msprop:Generator_TablePropName="EntryRahdari" msprop:Generator_RowDeletingName="EntryRahdariRowDeleting" msprop:Generator_RowChangingName="EntryRahdariRowChanging" msprop:Generator_RowEvHandlerName="EntryRahdariRowChangeEventHandler" msprop:Generator_RowDeletedName="EntryRahdariRowDeleted" msprop:Generator_RowClassName="EntryRahdariRow" msprop:Generator_UserTableName="EntryRahdari" msprop:Generator_RowEvArgName="EntryRahdariRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="PassNo" msprop:Generator_ColumnVarNameInTable="columnPassNo" msprop:Generator_ColumnPropNameInRow="PassNo" msprop:Generator_ColumnPropNameInTable="PassNoColumn" msprop:Generator_UserColumnName="PassNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CNIC" msprop:Generator_ColumnVarNameInTable="columnCNIC" msprop:Generator_ColumnPropNameInRow="CNIC" msprop:Generator_ColumnPropNameInTable="CNICColumn" msprop:Generator_UserColumnName="CNIC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Father" msprop:Generator_ColumnVarNameInTable="columnFather" msprop:Generator_ColumnPropNameInRow="Father" msprop:Generator_ColumnPropNameInTable="FatherColumn" msprop:Generator_UserColumnName="Father" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Department" msprop:Generator_ColumnVarNameInTable="columnDepartment" msprop:Generator_ColumnPropNameInRow="Department" msprop:Generator_ColumnPropNameInTable="DepartmentColumn" msprop:Generator_UserColumnName="Department" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProcedingTo" msprop:Generator_ColumnVarNameInTable="columnProcedingTo" msprop:Generator_ColumnPropNameInRow="ProcedingTo" msprop:Generator_ColumnPropNameInTable="ProcedingToColumn" msprop:Generator_UserColumnName="ProcedingTo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Days" msprop:Generator_ColumnVarNameInTable="columnDays" msprop:Generator_ColumnPropNameInRow="Days" msprop:Generator_ColumnPropNameInTable="DaysColumn" msprop:Generator_UserColumnName="Days" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DateIn" msprop:Generator_ColumnVarNameInTable="columnDateIn" msprop:Generator_ColumnPropNameInRow="DateIn" msprop:Generator_ColumnPropNameInTable="DateInColumn" msprop:Generator_UserColumnName="DateIn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DateOut" msprop:Generator_ColumnVarNameInTable="columnDateOut" msprop:Generator_ColumnPropNameInRow="DateOut" msprop:Generator_ColumnPropNameInTable="DateOutColumn" msprop:Generator_UserColumnName="DateOut" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Rahdari" msprop:Generator_TableClassName="RahdariDataTable" msprop:Generator_TableVarName="tableRahdari" msprop:Generator_TablePropName="Rahdari" msprop:Generator_RowDeletingName="RahdariRowDeleting" msprop:Generator_RowChangingName="RahdariRowChanging" msprop:Generator_RowEvHandlerName="RahdariRowChangeEventHandler" msprop:Generator_RowDeletedName="RahdariRowDeleted" msprop:Generator_UserTableName="Rahdari" msprop:Generator_RowChangedName="RahdariRowChanged" msprop:Generator_RowEvArgName="RahdariRowChangeEvent" msprop:Generator_RowClassName="RahdariRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="CNIC" msprop:Generator_ColumnVarNameInTable="columnCNIC" msprop:Generator_ColumnPropNameInRow="CNIC" msprop:Generator_ColumnPropNameInTable="CNICColumn" msprop:Generator_UserColumnName="CNIC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Name" msprop:Generator_ColumnVarNameInTable="columnName" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_UserColumnName="Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Father" msprop:Generator_ColumnVarNameInTable="columnFather" msprop:Generator_ColumnPropNameInRow="Father" msprop:Generator_ColumnPropNameInTable="FatherColumn" msprop:Generator_UserColumnName="Father" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Department" msprop:Generator_ColumnVarNameInTable="columnDepartment" msprop:Generator_ColumnPropNameInRow="Department" msprop:Generator_ColumnPropNameInTable="DepartmentColumn" msprop:Generator_UserColumnName="Department" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProcedingTo" msprop:Generator_ColumnVarNameInTable="columnProcedingTo" msprop:Generator_ColumnPropNameInRow="ProcedingTo" msprop:Generator_ColumnPropNameInTable="ProcedingToColumn" msprop:Generator_UserColumnName="ProcedingTo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Days" msprop:Generator_ColumnVarNameInTable="columnDays" msprop:Generator_ColumnPropNameInRow="Days" msprop:Generator_ColumnPropNameInTable="DaysColumn" msprop:Generator_UserColumnName="Days" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DateIn" msprop:Generator_ColumnVarNameInTable="columnDateIn" msprop:Generator_ColumnPropNameInRow="DateIn" msprop:Generator_ColumnPropNameInTable="DateInColumn" msprop:Generator_UserColumnName="DateIn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DateOut" msprop:Generator_ColumnVarNameInTable="columnDateOut" msprop:Generator_ColumnPropNameInRow="DateOut" msprop:Generator_ColumnPropNameInTable="DateOutColumn" msprop:Generator_UserColumnName="DateOut" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ValidUpto" msprop:Generator_ColumnVarNameInTable="columnValidUpto" msprop:Generator_ColumnPropNameInRow="ValidUpto" msprop:Generator_ColumnPropNameInTable="ValidUptoColumn" msprop:Generator_UserColumnName="ValidUpto" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Address" msprop:Generator_ColumnVarNameInTable="columnAddress" msprop:Generator_ColumnPropNameInRow="Address" msprop:Generator_ColumnPropNameInTable="AddressColumn" msprop:Generator_UserColumnName="Address" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VisitorPassNo" msprop:Generator_ColumnVarNameInTable="columnVisitorPassNo" msprop:Generator_ColumnPropNameInRow="VisitorPassNo" msprop:Generator_ColumnPropNameInTable="VisitorPassNoColumn" msprop:Generator_UserColumnName="VisitorPassNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VehicleNo" msprop:Generator_ColumnVarNameInTable="columnVehicleNo" msprop:Generator_ColumnPropNameInRow="VehicleNo" msprop:Generator_ColumnPropNameInTable="VehicleNoColumn" msprop:Generator_UserColumnName="VehicleNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NoofIndividual" msprop:Generator_ColumnVarNameInTable="columnNoofIndividual" msprop:Generator_ColumnPropNameInRow="NoofIndividual" msprop:Generator_ColumnPropNameInTable="NoofIndividualColumn" msprop:Generator_UserColumnName="NoofIndividual" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ExitDateTime" msprop:Generator_ColumnVarNameInTable="columnExitDateTime" msprop:Generator_ColumnPropNameInRow="ExitDateTime" msprop:Generator_ColumnPropNameInTable="ExitDateTimeColumn" msprop:Generator_UserColumnName="ExitDateTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Path" msprop:Generator_ColumnVarNameInTable="columnPath" msprop:Generator_ColumnPropNameInRow="Path" msprop:Generator_ColumnPropNameInTable="PathColumn" msprop:Generator_UserColumnName="Path" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="MilitaryVehicle" msprop:Generator_TableClassName="MilitaryVehicleDataTable" msprop:Generator_TableVarName="tableMilitaryVehicle" msprop:Generator_RowChangedName="MilitaryVehicleRowChanged" msprop:Generator_TablePropName="MilitaryVehicle" msprop:Generator_RowDeletingName="MilitaryVehicleRowDeleting" msprop:Generator_RowChangingName="MilitaryVehicleRowChanging" msprop:Generator_RowEvHandlerName="MilitaryVehicleRowChangeEventHandler" msprop:Generator_RowDeletedName="MilitaryVehicleRowDeleted" msprop:Generator_RowClassName="MilitaryVehicleRow" msprop:Generator_UserTableName="MilitaryVehicle" msprop:Generator_RowEvArgName="MilitaryVehicleRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="ConvoyName" msprop:Generator_ColumnVarNameInTable="columnConvoyName" msprop:Generator_ColumnPropNameInRow="ConvoyName" msprop:Generator_ColumnPropNameInTable="ConvoyNameColumn" msprop:Generator_UserColumnName="ConvoyName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Officers" msprop:Generator_ColumnVarNameInTable="columnOfficers" msprop:Generator_ColumnPropNameInRow="Officers" msprop:Generator_ColumnPropNameInTable="OfficersColumn" msprop:Generator_UserColumnName="Officers" type="xs:int" minOccurs="0" />
+              <xs:element name="JCOs" msprop:Generator_ColumnVarNameInTable="columnJCOs" msprop:Generator_ColumnPropNameInRow="JCOs" msprop:Generator_ColumnPropNameInTable="JCOsColumn" msprop:Generator_UserColumnName="JCOs" type="xs:int" minOccurs="0" />
+              <xs:element name="Soldiers" msprop:Generator_ColumnVarNameInTable="columnSoldiers" msprop:Generator_ColumnPropNameInRow="Soldiers" msprop:Generator_ColumnPropNameInTable="SoldiersColumn" msprop:Generator_UserColumnName="Soldiers" type="xs:int" minOccurs="0" />
+              <xs:element name="FiveTon" msprop:Generator_ColumnVarNameInTable="columnFiveTon" msprop:Generator_ColumnPropNameInRow="FiveTon" msprop:Generator_ColumnPropNameInTable="FiveTonColumn" msprop:Generator_UserColumnName="FiveTon" type="xs:int" minOccurs="0" />
+              <xs:element name="DCabin" msprop:Generator_ColumnVarNameInTable="columnDCabin" msprop:Generator_ColumnPropNameInRow="DCabin" msprop:Generator_ColumnPropNameInTable="DCabinColumn" msprop:Generator_UserColumnName="DCabin" type="xs:int" minOccurs="0" />
+              <xs:element name="Remarks" msprop:Generator_ColumnVarNameInTable="columnRemarks" msprop:Generator_ColumnPropNameInRow="Remarks" msprop:Generator_ColumnPropNameInTable="RemarksColumn" msprop:Generator_UserColumnName="Remarks" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ComanderName" msprop:Generator_ColumnVarNameInTable="columnComanderName" msprop:Generator_ColumnPropNameInRow="ComanderName" msprop:Generator_ColumnPropNameInTable="ComanderNameColumn" msprop:Generator_UserColumnName="ComanderName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CivilVehicle" msprop:Generator_ColumnVarNameInTable="columnCivilVehicle" msprop:Generator_ColumnPropNameInRow="CivilVehicle" msprop:Generator_ColumnPropNameInTable="CivilVehicleColumn" msprop:Generator_UserColumnName="CivilVehicle" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:EntryVeh" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="AddDps_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:AddDps" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="MilitaryVehicle_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:MilitaryVehicle" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

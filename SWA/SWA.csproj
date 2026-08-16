@@ -1,0 +1,738 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5088D6AE-DC62-45E1-A264-854292887B6B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SWA</RootNamespace>
+    <AssemblyName>SWA</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WebCam_Capture">
+      <HintPath>..\WebCam_Capture.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ADD DPs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADD DPs.Designer.cs">
+      <DependentUpon>ADD DPs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddVehicle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddVehicle.Designer.cs">
+      <DependentUpon>AddVehicle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddVehicleNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddVehicleNew.Designer.cs">
+      <DependentUpon>AddVehicleNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="clsTables.cs" />
+    <Compile Include="ColorReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ColorReportForm.Designer.cs">
+      <DependentUpon>ColorReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="connection.cs" />
+    <Compile Include="RahdariTab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RahdariTab.Designer.cs">
+      <DependentUpon>RahdariTab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetTest.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetTest.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DateSetSWAEntryDpsReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DateSetSWAEntryDpsReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SummaryForm1.Designer.cs">
+      <DependentUpon>SummaryForm1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RahdariNew1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RahdariNew1.Designer.cs">
+      <DependentUpon>RahdariNew1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSWA.cs">
+      <DependentUpon>DataSetSWA.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSetSWA.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSWA.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DateReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DateReport.Designer.cs">
+      <DependentUpon>DateReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EntryDps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EntryDps.Designer.cs">
+      <DependentUpon>EntryDps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EntryExitForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EntryExitForm.Designer.cs">
+      <DependentUpon>EntryExitForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExitDps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExitDps.Designer.cs">
+      <DependentUpon>ExitDps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExitSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExitSummaryForm.Designer.cs">
+      <DependentUpon>ExitSummaryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExpireRahdari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExpireRahdari.Designer.cs">
+      <DependentUpon>ExpireRahdari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper.cs" />
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManageDPs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManageDPs.Designer.cs">
+      <DependentUpon>ManageDPs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MilitaryVehicle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MilitaryVehicle.Designer.cs">
+      <DependentUpon>MilitaryVehicle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewEntryDps.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewEntryDps.Designer.cs">
+      <DependentUpon>NewEntryDps.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewMainForm.Designer.cs">
+      <DependentUpon>NewMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Provider.cs" />
+    <Compile Include="Rahdari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rahdari.Designer.cs">
+      <DependentUpon>Rahdari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RahdariNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RahdariNew.Designer.cs">
+      <DependentUpon>RahdariNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RahdariReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RahdariReportForm.Designer.cs">
+      <DependentUpon>RahdariReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report WattanCard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report WattanCard.Designer.cs">
+      <DependentUpon>Report WattanCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportCNIC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportCNIC.Designer.cs">
+      <DependentUpon>ReportCNIC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportVillage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportVillage.Designer.cs">
+      <DependentUpon>ReportVillage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Resources.Designer.cs" />
+    <Compile Include="SampleImages.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SampleImages.Designer.cs">
+      <DependentUpon>SampleImages.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchDPs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchDPs.Designer.cs">
+      <DependentUpon>SearchDPs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchVeh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchVeh.Designer.cs">
+      <DependentUpon>SearchVeh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SmartSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SmartSearch.Designer.cs">
+      <DependentUpon>SmartSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SummaryForm.Designer.cs">
+      <DependentUpon>SummaryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataExit.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataExit.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSet1.cs" />
+    <Compile Include="SWADataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSet1TableAdapters.cs" />
+    <Compile Include="SWADataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSetEntry.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSetEntry.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSetForReportByColor.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSetForReportByColor.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSetRahdariReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSetRahdariReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SWADataSetVehicleDateReport.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SWADataSetVehicleDateReport.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Tasks.cs" />
+    <Compile Include="UnverifiedReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UnverifiedReport.Designer.cs">
+      <DependentUpon>UnverifiedReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateDeleteDPs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateDeleteDPs.Designer.cs">
+      <DependentUpon>UpdateDeleteDPs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateDeleteEntryExit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateDeleteEntryExit.Designer.cs">
+      <DependentUpon>UpdateDeleteEntryExit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VehicleManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VehicleManage.Designer.cs">
+      <DependentUpon>VehicleManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VehReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VehReport.Designer.cs">
+      <DependentUpon>VehReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WebCam.cs" />
+    <EmbeddedResource Include="ADD DPs.resx">
+      <DependentUpon>ADD DPs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddVehicle.resx">
+      <DependentUpon>AddVehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddVehicleNew.resx">
+      <DependentUpon>AddVehicleNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ColorReportForm.resx">
+      <DependentUpon>ColorReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConvoyReport.rdlc" />
+    <EmbeddedResource Include="RahdariTab.resx">
+      <DependentUpon>RahdariTab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EntryDpsReportByDate.rdlc" />
+    <EmbeddedResource Include="EntrySummary.rdlc" />
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="Report2.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RahdariReportByDate.rdlc" />
+    <EmbeddedResource Include="RahdariExpiredReport.rdlc" />
+    <EmbeddedResource Include="ReportByColor.rdlc" />
+    <EmbeddedResource Include="ReportConvoy.rdlc" />
+    <EmbeddedResource Include="ReportEntryDpsByDate.rdlc" />
+    <EmbeddedResource Include="VehicleReportByDate.rdlc" />
+    <EmbeddedResource Include="SummaryForm1.resx">
+      <DependentUpon>SummaryForm1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RahdariNew1.resx">
+      <DependentUpon>RahdariNew1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateReport.resx">
+      <DependentUpon>DateReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateReportDps.rdlc" />
+    <EmbeddedResource Include="EntryDps.resx">
+      <DependentUpon>EntryDps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EntryExitForm.resx">
+      <DependentUpon>EntryExitForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EntrySummaryReport.rdlc" />
+    <EmbeddedResource Include="ExitDps.resx">
+      <DependentUpon>ExitDps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExitSummaryForm.resx">
+      <DependentUpon>ExitSummaryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExitSummaryReport.rdlc" />
+    <EmbeddedResource Include="ExpiredRahdariReport.rdlc" />
+    <EmbeddedResource Include="ExpireRahdari.resx">
+      <DependentUpon>ExpireRahdari.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManageDPs.resx">
+      <DependentUpon>ManageDPs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MilitaryVehicle.resx">
+      <DependentUpon>MilitaryVehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewEntryDps.resx">
+      <DependentUpon>NewEntryDps.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewMainForm.resx">
+      <DependentUpon>NewMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rahdari.resx">
+      <DependentUpon>Rahdari.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RahdariNew.resx">
+      <DependentUpon>RahdariNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RahdariReport.rdlc" />
+    <EmbeddedResource Include="RahdariReportForm.rdlc" />
+    <EmbeddedResource Include="RahdariReportForm.resx">
+      <DependentUpon>RahdariReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report WattanCard.resx">
+      <DependentUpon>Report WattanCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportCNIC.rdlc" />
+    <EmbeddedResource Include="ReportCNIC.resx">
+      <DependentUpon>ReportCNIC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportExpiredRahdari.rdlc" />
+    <EmbeddedResource Include="ReportRahdari.rdlc" />
+    <EmbeddedResource Include="ReportVillage.resx">
+      <DependentUpon>ReportVillage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SampleImages.resx">
+      <DependentUpon>SampleImages.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SearchDPs.resx">
+      <DependentUpon>SearchDPs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SearchVeh.resx">
+      <DependentUpon>SearchVeh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SmartSearch.resx">
+      <DependentUpon>SmartSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SummaryForm.resx">
+      <DependentUpon>SummaryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UnverifiedReport.resx">
+      <DependentUpon>UnverifiedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateDeleteDPs.resx">
+      <DependentUpon>UpdateDeleteDPs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateDeleteEntryExit.resx">
+      <DependentUpon>UpdateDeleteEntryExit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VehicleDateReport.rdlc" />
+    <EmbeddedResource Include="VehicleManage.resx">
+      <DependentUpon>VehicleManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VehicleReport.rdlc" />
+    <EmbeddedResource Include="VehReport.resx">
+      <DependentUpon>VehReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VerificationReport.rdlc" />
+    <EmbeddedResource Include="VillageReport.rdlc" />
+    <EmbeddedResource Include="WattanCardReport.rdlc" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSWA.xsc">
+      <DependentUpon>DataSetSWA.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSWA.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSWA.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetSWA.xss">
+      <DependentUpon>DataSetSWA.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTest.xsc">
+      <DependentUpon>DataSetTest.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetTest.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetTest.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetTest.xss">
+      <DependentUpon>DataSetTest.xsd</DependentUpon>
+    </None>
+    <None Include="DateSetSWAEntryDpsReport.xsc">
+      <DependentUpon>DateSetSWAEntryDpsReport.xsd</DependentUpon>
+    </None>
+    <None Include="DateSetSWAEntryDpsReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DateSetSWAEntryDpsReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DateSetSWAEntryDpsReport.xss">
+      <DependentUpon>DateSetSWAEntryDpsReport.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SWADataExit.xsc">
+      <DependentUpon>SWADataExit.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataExit.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataExit.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataExit.xss">
+      <DependentUpon>SWADataExit.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet.xsc">
+      <DependentUpon>SWADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSet.xss">
+      <DependentUpon>SWADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet1.xsc">
+      <DependentUpon>SWADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSet1.xss">
+      <DependentUpon>SWADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet2.xsc">
+      <DependentUpon>SWADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSet2.xss">
+      <DependentUpon>SWADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetEntry.xsc">
+      <DependentUpon>SWADataSetEntry.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetEntry.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSetEntry.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSetEntry.xss">
+      <DependentUpon>SWADataSetEntry.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetForReportByColor.xsc">
+      <DependentUpon>SWADataSetForReportByColor.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetForReportByColor.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSetForReportByColor.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSetForReportByColor.xss">
+      <DependentUpon>SWADataSetForReportByColor.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetRahdariReport.xsc">
+      <DependentUpon>SWADataSetRahdariReport.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetRahdariReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSetRahdariReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSetRahdariReport.xss">
+      <DependentUpon>SWADataSetRahdariReport.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetVehicleDateReport.xsc">
+      <DependentUpon>SWADataSetVehicleDateReport.xsd</DependentUpon>
+    </None>
+    <None Include="SWADataSetVehicleDateReport.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SWADataSetVehicleDateReport.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SWADataSetVehicleDateReport.xss">
+      <DependentUpon>SWADataSetVehicleDateReport.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SWA.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cc.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SWA1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indlsearch.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\newrecord.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Rahdari.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vechile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EErecord.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cnic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WC.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Date.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Rah.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vilage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vehicle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unverified.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\img1.jpg" />
+    <Content Include="Images\img2.jpg" />
+    <Content Include="Images\img3.jpg" />
+    <Content Include="Resources\convoy.png" />
+    <None Include="Resources\ColorReport.png" />
+    <None Include="Resources\1.jpg" />
+    <None Include="Resources\2222.png" />
+    <None Include="Resources\1111.png" />
+    <None Include="Resources\Picture42.png" />
+    <None Include="Resources\Picture22.png" />
+    <None Include="Resources\Picture112.png" />
+    <None Include="Resources\Picture3 %282%291.png" />
+    <None Include="Resources\Picture3 %282%29.png" />
+    <None Include="Resources\Picture32.png" />
+    <None Include="Resources\Picture1 %282%29.png" />
+    <None Include="Resources\Picture111.png" />
+    <None Include="Resources\Picture110.png" />
+    <None Include="Resources\Picture21.png" />
+    <None Include="Resources\dps1.png" />
+    <None Include="Resources\hello.png" />
+    <None Include="Resources\what.png" />
+    <None Include="Resources\E-rahdari.png" />
+    <None Include="Resources\google-chrome-print.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties\DataSources\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
