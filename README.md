@@ -72,7 +72,7 @@ The application follows a traditional desktop application architecture consistin
 
                  Reporting
                      |
-                     v
+...
         Microsoft ReportViewer / RDLC
 ```
 
