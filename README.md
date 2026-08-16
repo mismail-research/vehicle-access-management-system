@@ -72,7 +72,7 @@ The application follows a traditional desktop application architecture consistin
 
                  Reporting
                      |
-...
+
         Microsoft ReportViewer / RDLC
 ```
 
@@ -151,7 +151,7 @@ Vehicle-Access-Management-System/
 ├── .gitignore
 ├── README.md
 └── dir
-...
+
        
 ```
 ## Main Components
@@ -181,11 +181,11 @@ Recommended prerequisites:
 
 ### Clone the Repository
 
-```bash
+
 git clone https://github.com/mismail-research/vehicle-access-management-system.git
 Navigate to the project directory:
 
-```bash
+
 cd vehicle-access-management-system
 After opening the project:
 
