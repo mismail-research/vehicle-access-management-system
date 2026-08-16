@@ -74,6 +74,7 @@ The application follows a traditional desktop application architecture consistin
                      |
                      v
         Microsoft ReportViewer / RDLC
+
 ## Functional Modules
 
 ### Vehicle Management
